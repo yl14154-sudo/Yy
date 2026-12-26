@@ -1373,6 +1373,14 @@
     ]
 ], next: "cattachment"
             },
+            innerland: {
+                category: "creative-tech", title: "Innerland - An Interactive Digital Sandplay Experience", cardDescription: "An AI-Powered Digital Sandbox for Creative Expression and Self-Reflection", subtitle: "An AI-Powered Digital Sandbox for Creative Expression and Self-Reflection", cover: "image", hero: asset("innerland-cover.png"), external: "https://yl14154-sudo.github.io/innerland/", sections: [
+                    ["Overview", "Innerland is an interactive digital sandplay project inspired by traditional sandplay therapy. The idea came from my interest in how people use miniature figures and objects to represent personal experiences and emotions. Through reading <em>Sandtray Therapy: A Practical Manual</em> and researching sandplay practices, I became interested in its use of non-verbal expression and symbolic play. I wanted to bring this experience into a digital environment, making it possible for users to create and explore their own miniature worlds without the limitations of a physical sand tray."],
+                    ["How It Works", "Users build their own scenes by selecting 3D objects from an object library, including people, animals, plants, houses, and natural elements. The virtual sandbox is developed with Three.js, with GLTFLoader for loading 3D models and OrbitControls for scene navigation. Hand tracking is implemented using MediaPipe and ml5.js, allowing users to grab, move, rotate, and scale objects through gestures. Once a scene is completed, a screenshot is sent to an external AI API for analysis. The API processes the visual input and returns a scene description, possible symbolic observations, and open-ended reflection questions, which are then presented to the user through the interface."],
+                    ["Reflection", "The project focuses on making digital sandplay feel intuitive and accessible. Instead of asking users to explain their thoughts through text, it gives them a space to express themselves through the objects they choose and how they arrange them. AI-generated feedback adds another layer to the experience, while leaving the interpretation open to the user. Innerland is intended for creative exploration and personal reflection, rather than psychological assessment or diagnosis."],
+                    ["Have a try", '<a class="home-link" href="https://yl14154-sudo.github.io/innerland/" target="_blank" rel="noopener">Try Innerland →</a>']
+                ], next: "cattachment"
+            },
             cattachment: {
                 category: "project", title: "Cattachment — An Installation Exhibited at NYU ITP Spring Show 2026", cardDescription: "An interactive installation that makes attachment styles tangible through playful encounters with three responsive cats.", subtitle: "Cattachment: An interactive exploration of attachment", cover: "image", hero: asset("Cattachment/IMG_4711.JPG"), video: "https://player.vimeo.com/video/1239159446?title=0&byline=0&portrait=0&dnt=1&transparent=0", images: [asset("Cattachment/IMG_4711.JPG")], sections: [
                     ["Overview", "What if attachment styles could be experienced rather than explained? Cattachment is an interactive installation that turns attachment theory into a playful, embodied experience. Players interact with three cats representing secure, anxious, and avoidant attachment styles through simple actions such as petting, waiting, and reconnecting."],
@@ -1410,10 +1418,12 @@
             { category: "design", title: "Chance — UI/UX Design", src: asset("lab_design.png"), url: "https://www.figma.com/proto/vsZkcz7yvrsFpZRDCuxbz4/Designathon---Chance---UI-UX?node-id=28-3008&starting-point-node-id=28%3A3008&t=nExIPqY5L2h4iIOv-1", tone: "image" },
             { category: "design", title: "NYU Student Dashboard Redesign", description: projects.dashboard.cardDescription, src: projects.dashboard.hero, projectID: "dashboard", tone: "image" },
             { category: "ai", title: "Pet Home", description: "An AI Agent built for pet-first shopping, personalized discovery, and everyday pet care.", url: "https://app-763327352826.us-central1.run.app/", tone: "live" },
+            { category: "ai", title: "Dreamcore Dreamscapes", description: "An AI-powered dreamscape exploring surreal environments and atmospheric storytelling.", url: "https://yl14154-sudo.github.io/dreamcore-dreamscapes/", tone: "live" },
+            { category: "ai", title: "AI Video Experiment", description: "An AI-generated video study exploring dreamlike motion, light, and atmosphere.", src: "https://player.vimeo.com/video/1258009697?title=0&byline=0&portrait=0&dnt=1&transparent=0", tone: "vimeo" },
             { category: "media", title: "The Story Of The Chocolate", src: "https://player.vimeo.com/video/1239154045?title=0&byline=0&portrait=0&dnt=1&transparent=0", tone: "vimeo" }
         ];
 
-        const workOrder = ["cattachment", "bloom", "freshly"];
+        const workOrder = ["cattachment", "bloom", "freshly", "innerland"];
         projects.freshly.category = "ux-product";
         projects.cattachment.category = projects.bloom.category = "creative-tech";
         const projectCollections = {
